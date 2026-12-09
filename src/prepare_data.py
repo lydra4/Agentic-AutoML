@@ -1,8 +1,6 @@
 import hydra
 from omegaconf import DictConfig
 
-from utils.general_utils import setup_logging
-
 
 @hydra.main(
     version_base=None,
@@ -10,7 +8,7 @@ from utils.general_utils import setup_logging
     config_name="config.yaml",
 )
 def main(cfg: DictConfig) -> None:
-    setup_logging()
+    pass
 
 
 if __name__ == "__main__":
