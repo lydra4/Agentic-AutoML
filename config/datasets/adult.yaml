@@ -1,0 +1,9 @@
+loader:
+    _target_: sklearn.datasets.fetch_openml
+    data_id: 1590
+    as_frame: true
+    parser: liac-arff
+target: class
+task_type: classification
+metric: roc_auc
+drop_columns: []

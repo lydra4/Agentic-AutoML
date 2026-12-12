@@ -1,2 +1,16 @@
 defaults:
   - hydra: default
+  - datasets@datasets.titanic: titanic
+  - datasets@datasets.adult: adult
+  - datasets@datasets.bank_marketing: bank_marketing
+  - datasets@datasets.credit_g: credit_g
+  - datasets@datasets.california_housing: california_housing
+  - _self_
+
+paths:
+  raw_dir: data/01-raw
+  preprocessed_dir: data/02-preprocessed
+
+split:
+  seed: 42
+  test_size: 0.2
