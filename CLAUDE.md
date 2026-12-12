@@ -6,7 +6,7 @@ Config via Hydra, environment via uv (`pyproject.toml` + `uv.lock`, Python 3.13.
 ## Commands
 
 - `make setup` / `make remove`: create / delete the uv environment (`.venv`)
-- `uv add <pkg>` / `uv add --dev <pkg>`: add a prod / dev dependency (updates `uv.lock`)
+- `uv add <pkg>` / `uv add --dev <pkg>`: add a production / dev library (never `pip install`)
 - `make test`: pytest with coverage
 - `make check`: pre-commit (ruff, ty, yaml/json checks, gitleaks, nbstripout)
 - `make build` / `make run`: Docker image / container (port 7860)
