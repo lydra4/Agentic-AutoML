@@ -1,62 +1,59 @@
 {
-    "permissions": {
-        "allow": [
-            "Bash(make test)",
-            "Bash(make check)",
-            "Bash(pytest:*)",
-            "Bash(ruff check:*)",
-            "Bash(ruff format:*)",
-            "Bash(ty check:*)",
-            "Bash(pre-commit run:*)",
-            "Bash(uv run pytest:*)",
-            "Bash(uv run ruff check:*)",
-            "Bash(uv run ruff format:*)",
-            "Bash(uv run ty check:*)",
-            "Bash(uv run pre-commit run:*)",
-            "Bash(git status)",
-            "Bash(git diff:*)",
-            "Bash(git log:*)",
-            "Bash(git branch:*)",
-            "Bash(gh pr view:*)",
-            "Bash(gh pr list:*)"
-        ],
-        "ask": [
-            "Bash(git push:*)",
-            "Bash(git commit:*)",
-            "Bash(make build)",
-            "Bash(make run)",
-            "Bash(make clean)",
-            "Bash(make setup)",
-            "Bash(make remove)",
-            "Bash(uv add:*)",
-            "Bash(uv remove:*)",
-            "Bash(uv sync:*)",
-            "Bash(uv lock:*)",
-            "Bash(uv pip:*)",
-            "Bash(uv python:*)"
-        ],
-        "deny": [
-            "Read(./.env)",
-            "Read(./.env.local)",
-            "Read(./.env.*.local)",
-            "Read(./secrets/**)",
-            "Read(**/*.pem)",
-            "Read(**/*.key)",
-            "Bash(git push --force:*)",
-            "Bash(git push -f:*)",
-            "Bash(git reset --hard:*)",
-            "Bash(rm -rf:*)"
-        ]
-    },
-    "extraKnownMarketplaces": {
-        "lydra4-plugins": {
-            "source": {
-                "source": "github",
-                "repo": "lydra4/ai-project-claude-plugin"
-            }
-        }
-    },
-    "enabledPlugins": {
-        "ai-project@lydra4-plugins": true
+  "permissions": {
+    "allow": [
+      "Bash(make test)",
+      "Bash(make check)",
+      "Bash(uv run pytest:*)",
+      "Bash(uv run ruff check:*)",
+      "Bash(uv run ruff format:*)",
+      "Bash(uv run ty check:*)",
+      "Bash(uv run pre-commit run:*)",
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(git branch:*)",
+      "Bash(gh pr view:*)",
+      "Bash(gh pr list:*)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.local)",
+      "Read(./.env.*.local)",
+      "Read(./secrets/**)",
+      "Read(**/*.pem)",
+      "Read(**/*.key)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git reset --hard:*)",
+      "Bash(rm -rf:*)"
+    ],
+    "ask": [
+      "Bash(git push:*)",
+      "Bash(git commit:*)",
+      "Bash(make build)",
+      "Bash(make run)",
+      "Bash(make clean)",
+      "Bash(make setup)",
+      "Bash(make remove)",
+      "Bash(pip install:*)",
+      "Bash(conda:*)",
+      "Bash(uv add:*)",
+      "Bash(uv remove:*)",
+      "Bash(uv sync:*)",
+      "Bash(uv lock:*)",
+      "Bash(uv pip:*)"
+    ]
+  },
+  "enabledPlugins": {
+    "ai-project@lydra4-plugins": true
+  },
+  "extraKnownMarketplaces": {
+    "lydra4-plugins": {
+      "source": {
+        "source": "github",
+        "repo": "lydra4/ai-project-claude-plugin"
+      },
+      "autoUpdate": true
     }
+  }
 }
